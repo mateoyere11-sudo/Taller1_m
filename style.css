@@ -1,0 +1,17 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(34, 34, 84);
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(64, 64, 137);
+    height: 80px;
+}
